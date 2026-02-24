@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My HAPPY Home | Nationwide Assisted Living Placement & Advocacy</title>
+
+<meta name="description" content="My HAPPY Home, founded in Phoenix, Arizona, provides personalized nationwide assisted living placement and advocacy services. Boutique guidance. Calm transitions. Serving all 50 states.">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+font-family: 'Inter', sans-serif;
+background:#F8F5F2;
+color:#5F5B57;
+line-height:1.7;
+}
+
+h1,h2,h3 {
+font-family:'Playfair Display', serif;
+font-weight:600;
+color:#4E4A46;
+}
+
+header {
+background:#FFFFFF;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 2px 10px rgba(0,0,0,0.04);
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+header h1 {
+font-size:22px;
+}
+
+header span {
+font-size:13px;
+color:#9C948B;
+display:block;
+}
+
+nav a {
+text-decoration:none;
+margin-left:25px;
+color:#5F5B57;
+font-weight:500;
+}
+
+section {
+padding:80px 8%;
+max-width:1200px;
+margin:auto;
+}
+
+.hero {
+text-align:center;
+padding-top:120px;
+padding-bottom:120px;
+}
+
+.hero h2 {
+font-size:42px;
+margin-bottom:20px;
+}
+
+.hero p {
+max-width:720px;
+margin:auto;
+margin-bottom:35px;
+}
+
+.btn {
+display:inline-block;
+padding:14px 32px;
+background:#A3B18A;
+color:white;
+border-radius:40px;
+text-decoration:none;
+font-weight:500;
+transition:0.3s;
+}
+
+.btn:hover {
+background:#8A9C72;
+}
+
+.soft-section {
+background:#FFFFFF;
+border-radius:18px;
+padding:60px;
+margin-top:60px;
+box-shadow:0 10px 30px rgba(0,0,0,0.04);
+}
+
+.process-step {
+margin-bottom:25px;
+}
+
+.contact-box {
+background:#E7DED5;
+border-radius:18px;
+padding:60px;
+}
+
+form {
+display:flex;
+flex-direction:column;
+gap:15px;
+max-width:500px;
+margin-top:30px;
+}
+
+input, textarea {
+padding:14px;
+border-radius:10px;
+border:1px solid #ccc;
+font-family:'Inter', sans-serif;
+}
+
+button {
+padding:14px;
+border:none;
+border-radius:40px;
+background:#A3B18A;
+color:white;
+font-weight:500;
+cursor:pointer;
+}
+
+footer {
+text-align:center;
+padding:40px;
+font-size:14px;
+color:#888;
+}
+
+.sticky-cta {
+position:fixed;
+bottom:25px;
+right:25px;
+background:#A3B18A;
+color:white;
+padding:15px 25px;
+border-radius:50px;
+text-decoration:none;
+font-weight:500;
+box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+
+@media(max-width:768px){
+.hero h2 { font-size:30px; }
+section { padding:60px 6%; }
+.soft-section { padding:40px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div>
+<h1>My HAPPY Home</h1>
+<span>Founded in Phoenix, Arizona</span>
+</div>
+<nav>
+<a href="#about">About</a>
+<a href="#process">Process</a>
+<a href="#nationwide">Nationwide</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<h2>Finding the Right Home Should Feel Calm — Not Overwhelming.</h2>
+<p>My HAPPY Home provides personalized assisted living placement and advocacy services across all 50 states. Founded in Phoenix, Arizona, we serve families nationwide with thoughtful guidance, steady progress, and strong personal advocacy.</p>
+<a href="#contact" class="btn">Schedule Your Complimentary Consultation</a>
+</section>
+
+<section id="about" class="soft-section">
+<h2>Small by Design. Mighty in Dedication.</h2>
+<p>My HAPPY Home is intentionally boutique in size. We believe smaller allows for deeper focus, stronger advocacy, and meaningful personal attention.</p>
+<br>
+<p>You are never a number. Your detailed needs are never lost. There is no template approach to placement. Every resident is treated as an individual deserving of dignity, clarity, and respect.</p>
+<br>
+<p>We make steady, efficient progress each day — without pressure, without rushed move-ins — until your loved one is comfortably settled into the right community.</p>
+</section>
+
+<section id="process">
+<h2>Our Calm & Forward-Moving Process</h2>
+<div class="process-step"><strong>1. Personalized Discovery</strong><br>We carefully listen and gather detailed information about medical, emotional, and lifestyle needs.</div>
+<div class="process-step"><strong>2. Thoughtful Research</strong><br>We identify safe, licensed, and reputable communities aligned with those needs.</div>
+<div class="process-step"><strong>3. Advocacy & Communication</strong><br>We communicate directly with communities to ensure expectations are clearly understood.</div>
+<div class="process-step"><strong>4. Guided Evaluation</strong><br>We help you compare options calmly and confidently.</div>
+<div class="process-step"><strong>5. Smooth Transition</strong><br>We remain available through move-in and settling, ensuring comfort and clarity.</div>
+</section>
+
+<section id="nationwide" class="soft-section">
+<h2>Serving Families in All 50 States</h2>
+<p>Although founded in Phoenix, Arizona, My HAPPY Home proudly assists families nationwide.</p>
+<br>
+<p>We provide assisted living placement, memory care guidance, and specialized disability housing recommendations — always prioritizing safety, dignity, and personalized matching.</p>
+</section>
+
+<section id="contact" class="contact-box">
+<h2>Let’s Move Forward — Calmly and Confidently.</h2>
+<p>Complimentary Nationwide Consultation</p>
+
+<form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+<input type="text" name="name" placeholder="Your Name" required>
+<input type="email" name="email" placeholder="Your Email" required>
+<input type="tel" name="phone" placeholder="Phone Number">
+<textarea name="message" rows="5" placeholder="Tell us about your loved one’s needs..." required></textarea>
+<button type="submit">Request Consultation</button>
+</form>
+
+<br><br>
+<p><strong>Contact Person:</strong><br>
+Ms. Andrea Gonzales<br>
+Founder & Advisor<br>
+My HAPPY Home<br>
+Phoenix, Arizona</p>
+
+</section>
+
+<footer>
+© 2026 My HAPPY Home | Small by Design. Mighty in Dedication.
+</footer>
+
+<a href="#contact" class="sticky-cta">Schedule Consultation</a>
+
+</body>
+</html>
